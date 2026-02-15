@@ -1,0 +1,34 @@
+--- SCAN SUMMARY ---
+
+WORKING MODELS: 4
+- gemini-flash-lite-latest
+- gemini-2.5-flash-lite
+- gemini-2.5-flash-lite-preview-09-2025
+- gemini-robotics-er-1.5-preview
+
+QUOTA HIT (LIMIT > 0): 4
+- gemini-2.5-flash (Limit: 20)
+- gemini-flash-latest (Limit: 20)
+- gemini-2.5-flash-preview-09-2025 (Limit: 20)
+- gemini-3-flash-preview (Limit: 20)
+
+RESTRICTED (LIMIT 0): 13
+- gemini-2.5-pro
+- gemini-2.0-flash
+- gemini-2.0-flash-001
+- gemini-2.0-flash-exp-image-generation
+- gemini-2.0-flash-lite-001
+- gemini-2.0-flash-lite
+- gemini-exp-1206
+- gemini-2.5-pro-preview-tts
+- gemini-pro-latest
+- gemini-2.5-flash-image
+- gemini-3-pro-preview
+- gemini-3-pro-image-preview
+- gemini-2.5-computer-use-preview-10-2025
+
+NOT FOUND (404): 4
+- gemini-embedding-001
+- gemini-2.5-flash-native-audio-latest
+- gemini-2.5-flash-native-audio-preview-09-2025
+- gemini-2.5-flash-native-audio-preview-12-2025
